@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surat untuk Aulia</title>
+<style>
+body {
+  background: linear-gradient(120deg, #add8e6, #ffb6c1);
+  color: #333;
+  font-family: 'Georgia', serif;
+  padding: 40px;
+  text-align: center;
+}
+h1 {
+  color: #e75480;
+}
+p {
+  max-width: 700px;
+  margin: 20px auto;
+  line-height: 1.8em;
+  font-size: 1.1em;
+  text-align: left;
+}
+a {
+  background-color: #ff7eb9;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 25px;
+  display: inline-block;
+  margin-top: 30px;
+}
+a:hover {
+  background-color: #ff4f81;
+}
+.signature {
+  font-weight: bold;
+  text-align: right;
+  margin-right: 80px;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+  <h1>Untuk Aulia 🌹</h1>
+
+  <p>
+    Aulia yang lembut hatinya,<br><br>
+    Sejak hari kita berpisah, langkahku terasa kosong.<br>
+    Setiap pagi aku masih mencari alasan untuk tersenyum,<br>
+    dan alasan itu, ternyata, selalu berujung pada kenangan tentangmu.<br><br>
+
+    Aku ingat setiap tawa kecilmu,<br>
+    setiap kali kamu marah, tapi akhirnya tertawa juga.<br>
+    Semua itu bukan sekadar momen —<br>
+    tapi bagian dari aku yang tidak bisa hilang begitu saja.<br><br>
+
+    Aku menulis ini bukan untuk membuka luka,<br>
+    tapi untuk membuka kesempatan baru.<br>
+    Kalau kamu masih menyimpan sedikit rasa,<br>
+    biarkan kita mulai dari awal — perlahan, dengan cinta yang tumbuh lagi.<br><br>
+
+    Aku tak minta masa lalu kita sempurna,<br>
+    aku hanya ingin masa depan kita lebih lembut,<br>
+    penuh pengertian, dan saling menjaga.<br><br>
+
+    Kalau hatimu masih mendengarku,<br>
+    izinkan aku datang lagi — kali ini untuk tetap tinggal.<br><br>
+  </p>
+
+  <div class="signature">
+    Dengan tulus,<br>
+    Mahesa
+  </div>
+
+  <a href="galeri.html">Lihat Galeri Kenangan 💖</a>
+</body>
+</html>
